@@ -1,3 +1,7 @@
 Install bcnc linux:
+First, install pip comand in your system: sudo apt-get install python-pip.
+Si queremos instalar pip3 para python3, tendremos que utilizar los siguientes comandos:
+wget https://bootstrap.pypa.io/get-pip.py
+sudo python3 get-pip.py
 -[[https://github.com/vlachoudis/bCNC/wiki/Installation|]]
 -[[https://pypi.org/project/bCNC/|]]
