@@ -1,2 +1,2 @@
 Install bcnc linux:
-https://github.com/vlachoudis/bCNC/wiki/Installation
+[[https://github.com/vlachoudis/bCNC/wiki/Installation|]]
